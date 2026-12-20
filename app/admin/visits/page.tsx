@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft, BarChart3 } from "lucide-react";
-import { getVisits } from "@/lib/vercel-analytics";
+import { getVisits } from "@/lib/visits";
 
 export const dynamic = "force-dynamic";
 

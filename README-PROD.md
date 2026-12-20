@@ -12,4 +12,4 @@ Aunque las dos últimas variables conservan el prefijo histórico `KEYSTATIC`, a
 
 `POCKETBASE_URL` debe apuntar al servidor de PocketBase y no debe terminar en `/`. No configures variables `KEYSTATIC_SECRET` ni `KEYSTATIC_GITHUB_*`: el sitio ya no usa Keystatic.
 
-Para mostrar visitas en `/admin/visits`, agregá también `VERCEL_TOKEN` y `VERCEL_PROJECT_ID`. `VERCEL_TEAM_ID` solo es necesario si el proyecto pertenece a un equipo.
+Las visitas de `/admin/visits` se guardan en la colección `visitas` de PocketBase (campos de texto `vid`, `path`, `day`; reglas de acceso vacías, solo superuser). No requiere variables extra.
